@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Mauro Martínez Moré</title>
+<meta name="description" content="Mauro Martínez Moré, Department of Crop Sciences, University of Illinois Urbana-Champaign. Soybean breeding research integrating envirotyping, crop growth models, and physiology.">
+<meta property="og:title" content="Research | Mauro Martínez Moré">
+<meta property="og:image" content="https://mauromartinezmore.github.io/assets/img/pods-r8.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="banner small">
+  <div class="container topbar">
+    <a class="brand" href="index.html">Mauro Martínez Moré</a>
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="research.html" aria-current="page">Research</a><a href="publications.html">Publications</a><a href="outreach.html">Outreach</a><a href="cv.html">CV</a><a href="#contact">Contact me</a></nav>
+  </div>
+  <div class="container hero"><h1>Research</h1><p class="sub">Genotype × Environment × Management in soybean breeding</p></div>
+</header>
+<main>
+
+<section class="band">
+  <div class="container narrow">
+    <h2>Why it matters</h2>
+    <p>Breeders release high-yielding and specialty-market soybean varieties every year, yet genotype-by-environment (G×E) interactions remain a major challenge. When the ranking of lines changes from one environment to the next, selection gets harder and widely adapted varieties take longer to develop.</p>
+    <p>My dissertation tackles this from three angles. It studies a specialty-oil trait across many environments, combines crop growth models with genomic prediction, and looks at photosynthesis as a new selection target.</p>
+    <div class="stages" aria-label="Soybean crop cycle">
+      <figure><img src="assets/img/stage-ve.jpg" alt="Soybean seedling emerging from the soil" loading="lazy"><figcaption>VE · emergence</figcaption></figure>
+      <figure><img src="assets/img/stage-r1.jpg" alt="Purple soybean flowers" loading="lazy"><figcaption>R1 · flowering</figcaption></figure>
+      <figure><img src="assets/img/stage-r5.jpg" alt="Green soybean pods filling" loading="lazy"><figcaption>R5 · seed filling</figcaption></figure>
+      <figure><img src="assets/img/stage-r8.jpg" alt="Mature brown soybean pods" loading="lazy"><figcaption>R8 · maturity</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="container narrow">
+    <article class="chapter" id="chapter-1">
+      <div class="num">Chapter 1</div>
+      <h2>Locus-by-environment effects of HOLL alleles on yield</h2>
+      <span class="status">Manuscript in preparation</span>
+      <p>High oleic, low linolenic (HOLL) soybean oil is more stable and healthier, but HOLL alleles have been linked to yield penalties. These penalties had not been evaluated in material adapted to the U.S. North Central Region. Using near-isogenic lines and enviromic-aided prediction, this chapter tests whether the yield effect of each locus depends on the environment.</p>
+      <ul class="facts">
+        <li><b>17</b> environments, 2022–2025</li>
+        <li><b>IL, MO, NE</b></li>
+        <li><b>32</b> near-isogenic lines</li>
+        <li><b>16</b> genotypes</li>
+        <li><b>1,132</b> plot observations</li>
+      </ul>
+      <div class="btns" style="justify-content:flex-start"><a class="btn" href="assets/docs/SBW_2025_poster_Martinez_More.pdf">View the SBW 2025 poster (PDF)</a></div>
+    </article>
+
+    <article class="chapter" id="chapter-2">
+      <div class="num">Chapter 2</div>
+      <h2>Crop growth models with whole-genome prediction (CGM-WGP)</h2>
+      <span class="status">Preliminary results</span> <span class="status">Working on final analysis</span>
+
+      <p>Genomic prediction loses accuracy in untested environments. Crop growth models capture G×E but ignore DNA markers and need costly multi-environment phenotyping. CGM-WGP combines the two, and it had not yet been tested in soybean. This chapter builds that framework to predict phenology and yield, and asks at which stage of the breeding pipeline it pays off most.</p>
+      <ul class="facts">
+        <li><b>297</b> breeding lines from six breeding programs (NE, IA, OH, MI, IN, IL)</li>
+        <li><b>18</b> environments, 2024–2026</li>
+        <li><b>SoySNP50K</b> marker data</li>
+        <li>Maturity groups <b>2.5–3.5</b></li>
+      </ul>
+      <p>Line-by-line phenological parameters for APSIM were calibrated with a Markov chain Monte Carlo optimizer (Archontoulis et al., 2014), using observed days to flowering (R1) and maturity (R8) in Urbana and Monmouth, Illinois.</p>
+      <div class="split" style="margin-top:24px">
+        <figure class="framed"><img src="assets/img/phenology-r1.jpg" alt="Simulated versus observed days to flowering" loading="lazy"><figcaption>Days to flowering (R1). RMSE 1.3 days.</figcaption></figure>
+        <figure class="framed"><img src="assets/img/phenology-r8.jpg" alt="Simulated versus observed days to maturity" loading="lazy"><figcaption>Days to maturity (R8). RMSE 6.7 days.</figcaption></figure>
+      </div>
+      <figure class="framed" style="margin-top:24px">
+        <img src="assets/img/yield-sim-vs-obs.jpg" alt="Simulated versus observed grain yield in four environments" loading="lazy">
+        <figcaption>Simulated versus observed grain yield for the 115 calibrated lines. Dashed red line: 1:1.</figcaption>
+      </figure>
+      <div class="table-wrap" style="margin-top:20px">
+        <table>
+          <thead><tr><th>Environment</th><th class="n">Pearson r</th><th class="n">RMSE (kg/ha)</th><th class="n">NRMSE (%)</th></tr></thead>
+          <tbody>
+            <tr><td>Urbana 2024</td><td class="n">0.81</td><td class="n">270</td><td class="n">6.2</td></tr>
+            <tr><td>Monmouth 2024</td><td class="n">0.78</td><td class="n">372</td><td class="n">8.3</td></tr>
+            <tr><td>Monmouth 2025</td><td class="n">0.64</td><td class="n">477</td><td class="n">12.8</td></tr>
+            <tr><td>Urbana 2025</td><td class="n">0.65</td><td class="n">425</td><td class="n">10.8</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:20px"><strong>Next:</strong> working on analyses with 2026 data, making up 18 environments, and including DNA marker data.</p>
+      <div class="btns" style="justify-content:flex-start"><a class="btn" href="assets/docs/SBW_2026_poster_Martinez_More.pdf">View the SBW 2026 poster (PDF)</a><img class="soygen" src="assets/img/soygen-logo.png" alt="SOYGEN: Science Optimized Yield Gains across ENvironments"></div>
+    </article>
+
+    <article class="chapter" id="chapter-3">
+      <div class="num">Chapter 3</div>
+      <h2>Photosynthetic traits as breeding targets</h2>
+      <span class="status">Working on final analysis</span>
+
+      <p>Photosynthetic capacity is a proposed target for raising yield, but how much it varies among elite lines entering regional trials is unknown. This chapter measures the genetic variability of photosynthetic traits in a breeding population and asks whether they can inform selection and improve yield prediction.</p>
+      <ul class="facts">
+        <li><b>62</b> lines chosen from marker data (10 per program + 2 checks)</li>
+        <li><b>20</b> lines with full A/C<sub>i</sub> curves</li>
+        <li><b>4</b> environments: Urbana and Monmouth, 2025 and 2026</li>
+      </ul>
+      <p>Traits measured: chlorophyll content (SPAD), PSII efficiency (ΦPSII) and stomatal conductance (g<sub>sw</sub>), leaf mass per area (LMA), leaf area, and gas-exchange parameters (V<sub>cmax</sub>, J<sub>max</sub>).</p>
+      <figure class="framed" style="margin-top:24px">
+        <img src="assets/img/lma-by-line.png" alt="Box plots of predicted leaf mass per area for each breeding line, ordered from lowest to highest, ranging from about 4.5 to 6.8 mg per square centimeter" loading="lazy">
+        <figcaption>Predicted leaf mass per area (LMA, BLUP-based) for each breeding line across three environments. Lines are ordered from lowest to highest median.</figcaption>
+      </figure>
+      <div class="btns" style="justify-content:flex-start"><span class="btn spacer" aria-hidden="true">View the SBW 2026 poster (PDF)</span><img class="soygen" src="assets/img/soygen-logo.png" alt="SOYGEN: Science Optimized Yield Gains across ENvironments"></div>
+    </article>
+  </div>
+</section>
+
+<section class="band">
+  <div class="container center">
+    <h2>Earlier research</h2>
+    <p class="lead">During my MSc and BSc I studied how nodulated soybean plants respond to water deficit using translatomics, and how light quality shapes PSII energy partitioning across soybean genotypes.</p>
+    <div class="btns"><a class="btn ghost" href="publications.html">See publications</a></div>
+  </div>
+</section>
+
+</main>
+<footer class="footer" id="contact">
+  <div class="container row">
+    <div>
+      <strong style="color:#fff">Mauro Martínez Moré</strong><br>
+      Department of Crop Sciences<br>University of Illinois Urbana-Champaign<br>
+      <a href="mailto:maurom2@illinois.edu">maurom2@illinois.edu</a>
+    </div>
+    <div class="flinks">
+      <a href="https://scholar.google.com/citations?user=fPqAoXoAAAAJ&amp;hl=es">Google Scholar</a>
+      <a href="https://orcid.org/0000-0002-7551-313X">ORCID</a>
+      <a href="https://www.linkedin.com/in/mauro-mm/">LinkedIn</a>
+      <a href="assets/docs/Mauro_Martinez_More_CV.pdf">CV (PDF)</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
